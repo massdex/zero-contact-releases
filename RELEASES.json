@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "version": "2.4.0",
+      "tag": "v2.4.0",
+      "date": "2026-08-13",
+      "sourceTag": "v2.4.0",
+      "sourceCommit": "9086ed2e9a8a39c7a8edd8feea22951a651aecf2",
+      "url": "https://github.com/massdex/zero-contact-releases/releases/tag/v2.4.0",
+      "custody": "GitHub Release assets",
+      "files": [
+        {
+          "name": "zero-contact-update.json",
+          "bytes": 484,
+          "sha256": "f0783c319b6de143e149651f28a842c9c7508cf8261c22a878892bb42142d378"
+        },
+        {
+          "name": "ZeroContact-v2.4.0.apk",
+          "bytes": 6403027,
+          "sha256": "2f858323782c272a0e855b23d0f47d4835c0d18b9ab075800edc24d37149f820"
+        }
+      ]
+    },
+    {
+      "version": "2.4.1",
+      "tag": "v2.4.1",
+      "date": "2026-08-13",
+      "sourceTag": "v2.4.1",
+      "sourceCommit": "e095cedc3d586844d7e69051ef0fd9ee8730077f",
+      "url": "https://github.com/massdex/zero-contact-releases/releases/tag/v2.4.1",
+      "custody": "GitHub Release assets",
+      "files": [
+        {
+          "name": "zero-contact-update.json",
+          "bytes": 522,
+          "sha256": "d9249f69080ccfd2f8f51e4c4eb8e975624e0bc254b69bee8b2fdf01d21fe449"
+        },
+        {
+          "name": "ZeroContact-v2.4.1.apk",
+          "bytes": 6402839,
+          "sha256": "8c5687c5a87121f6675c198e56c97db4448736ea0b7bbfd03b6ac92c4e57cf7c"
+        }
+      ]
+    },
+    {
+      "version": "2.4.2",
+      "tag": "v2.4.2",
+      "date": "2026-08-15",
+      "sourceTag": "v2.4.2",
+      "sourceCommit": "17e21fffbbc67f461ed98a209042d5100885c9d1",
+      "url": "https://github.com/massdex/zero-contact-releases/releases/tag/v2.4.2",
+      "custody": "GitHub Release assets",
+      "files": [
+        {
+          "name": "zero-contact-update.json",
+          "bytes": 501,
+          "sha256": "3d0efff1a6ebb1cbd3e00646e0a2a32aebf90afc42d4b28d8c311b40c62b04e4"
+        },
+        {
+          "name": "ZeroContact-v2.4.2.apk",
+          "bytes": 6402927,
+          "sha256": "397a551c7d6927cadd14677a7d2ba241ec3d6a830220fa13e3968647c0db64bb"
+        }
+      ]
+    },
+    {
+      "version": "3.0.0",
+      "tag": "v3.0.0",
+      "date": "2026-08-16",
+      "sourceTag": "v3.0.0",
+      "sourceCommit": "0ce5607b983be59ef80acb6340b10aa2e6ddb554",
+      "url": "https://github.com/massdex/zero-contact-releases/releases/tag/v3.0.0",
+      "custody": "GitHub Release assets",
+      "files": [
+        {
+          "name": "zero-contact-update.json",
+          "bytes": 593,
+          "sha256": "3b8e1c717428ce47666dab81116217fa083f35c17bfd62d2d2918cd75ca49d03"
+        },
+        {
+          "name": "ZeroContact-v3.0.0.apk",
+          "bytes": 6406531,
+          "sha256": "972209a4e687d41cee629494e34acafe03483d638af6c36375fea570877af9a1"
+        }
+      ]
+    },
+    {
+      "version": "3.0.1",
+      "tag": "v3.0.1",
+      "date": "2026-12-03",
+      "sourceTag": "v3.0.1",
+      "sourceCommit": "ff4d05a93d48900758be589fcdcc6c7b750c559b",
+      "url": "https://github.com/massdex/zero-contact-releases/releases/tag/v3.0.1",
+      "directory": "3.0.1",
+      "files": [
+        {
+          "name": "ZeroContact-v3.0.1.apk",
+          "bytes": 6417682,
+          "sha256": "62ca57edc00e2f761ce678e5ed992f9acd33a39e20aab1bf3405969b955e2f5d"
+        },
+        {
+          "name": "zero-contact-update.json",
+          "bytes": 250,
+          "sha256": "68f2f653cb041718bfc13049823d431a2c2c75998d9d80a106a4a6295ba9c53d"
+        }
+      ],
+      "verification": {
+        "tests": 35,
+        "lintErrors": 0,
+        "independentReviews": 2,
+        "androidTrials": [
+          "Same-signer upgrade from v3.0.0 on Android API 35",
+          "Preference retention, QR sharing and paused download retry",
+          "Frozen v3.0.0 updater compatibility and substituted-digest rejection"
+        ]
+      }
+    }
+  ]
+}
